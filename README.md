@@ -4,9 +4,15 @@ Um banquinho de balanço para pendurar no **retrovisor interno do carro**. Ele f
 
 Todas as peças imprimem deitadas, **sem suporte e sem cola**, em PLA, numa **Bambu Lab A1** (mesa de 256 × 256 mm). Encosto e laterais encaixam por pressão com setas que estalam, e as alças têm anéis em C que estalam nos pinos.
 
-![Balanço montado com o Mini Jesus](preview/01_hero.png)
+<p align="center">
+  <img src="fotos/01_frente_de_cima.jpg" alt="Balanço impresso com o Mini Jesus" width="420">
+  &nbsp;
+  <img src="fotos/balanco_girando.gif" alt="Balanço girando na base" width="236">
+</p>
 
-> As imagens são renderizações do modelo 3D. O boneco aparece só como referência de encaixe: o modelo dele **não** faz parte deste repositório (veja [Créditos](#créditos)).
+<p align="center"><em>Peça impressa em PLA preto. <a href="fotos/balanco_girando.mp4">Vídeo completo (MP4)</a></em></p>
+
+> O modelo do boneco **não** faz parte deste repositório (veja [Créditos](#créditos)).
 
 ---
 
@@ -20,7 +26,18 @@ Todas as peças imprimem deitadas, **sem suporte e sem cola**, em PLA, numa **Ba
 - **Dois cabides com argola** para amarrar com cordão ou fita, o que serve em qualquer carro.
 - **Testado no computador:** colisões, encaixes, entrada do boneco e balanço até 180° (veja o [relatório](docs/RELATORIO_TESTES.md)).
 
-## Galeria
+## Fotos da peça impressa
+
+| | | |
+|---|---|---|
+| ![Frente](fotos/02_frente.jpg) | ![Frente, argola](fotos/03_frente_argola.jpg) | ![Três quartos](fotos/04_tres_quartos_a.jpg) |
+| ![Três quartos](fotos/05_tres_quartos_b.jpg) | ![Três quartos](fotos/06_tres_quartos_c.jpg) | ![Três quartos](fotos/07_tres_quartos_d.jpg) |
+
+Impresso na Bambu Lab A1 em PLA. O Mini Jesus fica firme no berço, com as pernas penduradas na frente, e o cabide de argola está em cima.
+
+## Galeria do modelo 3D
+
+![Balanço montado com o Mini Jesus (renderização)](preview/01_hero.png)
 
 | | |
 |---|---|
@@ -140,7 +157,8 @@ Parâmetros úteis:
 ```
 balanco_mesa_unica_v5_PLA.3mf   mesa pronta para a Bambu A1
 stl/  step/                     peças soltas
-preview/                        imagens
+fotos/                          fotos e vídeo da peça impressa
+preview/                        renderizações do modelo
 docs/                           guia de impressão, relatório de testes, prancha de medidas (PDF)
 balanco_cad.py                  modelo paramétrico (CadQuery)
 testes_encaixe_e_balanco.py     testes de encaixe e de balanço
