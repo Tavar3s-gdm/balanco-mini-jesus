@@ -1,0 +1,24 @@
+{
+  "colisoes": 0,
+  "snap_encosto": 0.3,
+  "snap_lateral_dir": 0.3,
+  "snap_lateral_esq": 0.3,
+  "fig_play": {
+    "frente (\u2212y)": 0.3515625,
+    "tr\u00e1s (+y)": 0.228515625,
+    "esquerda (\u2212x)": 0.228515625,
+    "direita (+x)": 0.240234375,
+    "para baixo": 0.005859375
+  },
+  "fig_path_ok": true,
+  "swing_lim": {
+    "1": 179,
+    "-1": 179
+  },
+  "tilt0": 0.21863407859251366,
+  "T_fb": 0.48929669172832774,
+  "T_side": 0.5269973462954065,
+  "mass": 13.112088393533668,
+  "d_com": 54.27004070140922,
+  "argola_ok": true
+}

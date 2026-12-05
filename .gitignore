@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+# modelo do Mini Jesus (de outro autor): não versionar
+stl/Base do banco com o Mini Jesus.3mf
+*.3mf.bak
+# imagem de referência de vídeo de terceiros
+video_ref_comparacao_antiga.png
+preview/00_comparacao.png
+preview/_*.png

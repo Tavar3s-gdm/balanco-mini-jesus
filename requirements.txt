@@ -1,0 +1,14 @@
+# Modelo e exportação
+cadquery>=2.4
+numpy
+shapely>=2.0
+# Malhas, testes de colisão e centro de massa
+trimesh
+manifold3d
+rtree
+networkx
+lxml
+# Imagens e prancha
+pyrender
+pillow
+matplotlib
