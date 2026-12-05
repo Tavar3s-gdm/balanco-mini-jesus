@@ -10,7 +10,7 @@ Todas as peças imprimem deitadas, **sem suporte e sem cola**, em PLA, numa **Ba
   <img src="fotos/balanco_girando.gif" alt="Balanço girando na base" width="236">
 </p>
 
-<p align="center"><em>Peça impressa em PLA preto. <a href="fotos/balanco_girando.mp4">Vídeo completo (MP4)</a></em></p>
+<p align="center"><em>Impresso a partir da <a href="balanco_mesa_unica_v5_PLA.3mf"><code>balanco_mesa_unica_v5_PLA.3mf</code></a>, em PLA preto. <a href="fotos/balanco_girando.mp4">Vídeo completo (MP4)</a></em></p>
 
 > O modelo do boneco **não** faz parte deste repositório (veja [Créditos](#créditos)).
 
@@ -33,7 +33,7 @@ Todas as peças imprimem deitadas, **sem suporte e sem cola**, em PLA, numa **Ba
 | ![Frente](fotos/02_frente.jpg) | ![Frente, argola](fotos/03_frente_argola.jpg) | ![Três quartos](fotos/04_tres_quartos_a.jpg) |
 | ![Três quartos](fotos/05_tres_quartos_b.jpg) | ![Três quartos](fotos/06_tres_quartos_c.jpg) | ![Três quartos](fotos/07_tres_quartos_d.jpg) |
 
-Impresso na Bambu Lab A1 em PLA. O Mini Jesus fica firme no berço, com as pernas penduradas na frente, e o cabide de argola está em cima.
+Impresso na Bambu Lab A1 em PLA, direto da mesa única [`balanco_mesa_unica_v5_PLA.3mf`](balanco_mesa_unica_v5_PLA.3mf), sem suporte e sem cola. O Mini Jesus fica firme no berço, com as pernas penduradas na frente, e o cabide de argola está em cima.
 
 ## Galeria do modelo 3D
 
